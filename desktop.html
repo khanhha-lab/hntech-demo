@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xem bản desktop – Demo giao diện Giá kệ HNTECH</title><meta name="robots" content="noindex,nofollow">
+<style>body{margin:0;background:#e9edf3;font:15px Roboto,Arial,sans-serif;color:#1d2433}
+.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 18px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06);position:sticky;top:0;z-index:2}
+.top a,.top button{border:1px solid #c9d2df;background:#fff;border-radius:999px;padding:7px 14px;font:600 14px inherit;font-family:inherit;cursor:pointer;color:inherit;text-decoration:none}
+.top button.on{background:#0848B5;color:#fff;border-color:#0848B5}
+.box{margin:18px auto;width:calc(100vw - 40px);max-width:1400px}
+.scr{border:1px solid #c9d2df;border-radius:12px 12px 0 0;background:#1d2433;padding:8px 12px;color:#cbd5e1;font-size:12px}
+.vp{position:relative;overflow:hidden;background:#fff;border:1px solid #c9d2df;border-top:0;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.vp iframe{width:1366px;border:0;transform-origin:0 0;position:absolute;top:0;left:0}</style></head>
+<body><div class="top"><a href="index.html">← Mục lục demo</a><a href="mobile.html">📱 Khung mobile</a><b>Khung desktop 1366px:</b><span id="b"></span></div>
+<div class="box"><div class="scr" id="u"></div><div class="vp" id="vp"><iframe id="f" title="Desktop"></iframe></div></div>
+<script>
+const PG=[["trang-chu.html","Trang chủ"],["danh-muc.html","Danh mục"],["san-pham.html","Sản phẩm"],["tin-tuc.html","Tin tức"],["bai-viet.html","Bài viết"],["lien-he.html","Liên hệ"],["gioi-thieu.html","Giới thiệu"]];
+let cur=new URLSearchParams(location.search).get("p")||"trang-chu.html";
+const f=document.getElementById("f"),vp=document.getElementById("vp");
+function fit(){const w=vp.clientWidth,s=Math.min(1,w/1366),h=Math.max(420,innerHeight-150);vp.style.height=h+"px";f.style.transform=`scale(${s})`;f.style.height=(h/s)+"px";}
+function draw(){f.src=cur;document.getElementById("u").textContent="giakehntech.com – bản đề xuất · "+PG.find(p=>p[0]===cur)[1];
+ document.getElementById("b").innerHTML=PG.map(p=>`<button class="${p[0]===cur?"on":""}" data-p="${p[0]}">${p[1]}</button>`).join(" ");
+ document.querySelectorAll("#b button").forEach(b=>b.onclick=()=>{cur=b.dataset.p;history.replaceState(0,"","?p="+cur);draw();});fit();}
+addEventListener("resize",fit);draw();
+</script></body></html>

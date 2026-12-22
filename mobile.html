@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xem bản mobile – Demo giao diện Giá kệ HNTECH</title><meta name="robots" content="noindex,nofollow">
+<style>body{margin:0;background:#e9edf3;font:15px Roboto,Arial,sans-serif;color:#1d2433}
+.top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 18px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.06);position:sticky;top:0;z-index:2}
+.top a,.top button{border:1px solid #c9d2df;background:#fff;border-radius:999px;padding:7px 14px;font:600 14px inherit;font-family:inherit;cursor:pointer;color:inherit;text-decoration:none}
+.top button.on{background:#0848B5;color:#fff;border-color:#0848B5}
+.row{display:flex;gap:24px;justify-content:center;padding:22px;flex-wrap:wrap}
+.ph{width:390px;height:min(780px,calc(100vh - 110px));border:10px solid #1d2433;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.ph iframe{width:100%;height:100%;border:0}</style></head>
+<body><div class="top"><a href="index.html">← Mục lục demo</a><a href="desktop.html">🖥 Khung desktop</a><b>Khung điện thoại 390px:</b><span id="b"></span></div>
+<div class="row" id="r"></div>
+<script>
+const PG=[["trang-chu.html","Trang chủ"],["danh-muc.html","Danh mục"],["san-pham.html","Sản phẩm"],["tin-tuc.html","Tin tức"],["bai-viet.html","Bài viết"],["lien-he.html","Liên hệ"],["gioi-thieu.html","Giới thiệu"]];
+const q=new URLSearchParams(location.search).get("p");
+let sel=q?q.split(","):["trang-chu.html","danh-muc.html","san-pham.html"];
+function draw(){document.getElementById("r").innerHTML=sel.map(p=>`<div class="ph"><iframe src="${p}" title="${p}"></iframe></div>`).join("");
+ document.getElementById("b").innerHTML=PG.map(p=>`<button class="${sel.includes(p[0])?"on":""}" data-p="${p[0]}">${p[1]}</button>`).join(" ");
+ document.querySelectorAll("#b button").forEach(b=>b.onclick=()=>{const p=b.dataset.p;sel=sel.includes(p)?sel.filter(x=>x!==p):[...sel,p];draw();});}
+draw();
+</script></body></html>
