@@ -31,7 +31,7 @@ function header() {
   </div></div>
   <header class="hd"><div class="wrap">
     <button class="icbtn burger" aria-label="Mở menu" onclick="mnav(1)">${I.menu}</button>
-    <a class="logo" href="trang-chu.html"><img src="${THEME}logo.png" alt="Giá kệ HNTECH"><b>GIÁ KỆ HNTECH</b></a>${pin("40,38", "l")}
+    <a class="logo" href="trang-chu.html"><img src="assets/img/logo.png?v=2312a" alt="Giá kệ HNTECH"><b>GIÁ KỆ HNTECH</b></a>${pin("40,38", "l")}
     <nav class="nav">${nav.map(n => n[2] === "cat"
       ? `<div class="dd"><a href="${n[1]}" class="${on === n[2] ? "on" : ""}">${n[0]} ▾</a><div class="dd-m">${dd}</div></div>`
       : `<a href="${n[1]}" class="${on === n[2] ? "on" : ""}">${n[0]}</a>`).join("")}</nav>
@@ -56,7 +56,7 @@ function footer() {
   return `
   <footer class="ft"><div class="wrap">
     <div>
-      <a class="lg" href="trang-chu.html"><img src="${THEME}logo.png" alt="Giá kệ HNTECH"><b>GIÁ KỆ HNTECH</b></a>${pin(7, "l")}
+      <a class="lg" href="trang-chu.html"><img src="assets/img/logo.png?v=2312a" alt="Giá kệ HNTECH"><b>GIÁ KỆ HNTECH</b></a>${pin(7, "l")}
       <div><b style="color:#fff">Công ty TNHH HN Tech</b> · MST 0110617814</div>
       <p style="margin:8px 0">Thiết kế, sản xuất và lắp đặt giá kệ kho hàng cho doanh nghiệp.</p>
       <div>📍 Văn phòng: 8/300 Nguyễn Xiển, Thanh Xuân, Hà Nội</div>
