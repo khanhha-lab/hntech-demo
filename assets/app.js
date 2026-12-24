@@ -59,7 +59,7 @@ function footer() {
       <a class="lg" href="trang-chu.html"><img src="assets/img/logo.png?v=2312a" alt="Giá kệ HNTECH"><b>GIÁ KỆ HNTECH</b></a>${pin(7, "l")}
       <div><b style="color:#fff">Công ty TNHH HN Tech</b> · MST 0110617814</div>
       <p style="margin:8px 0">Thiết kế, sản xuất và lắp đặt giá kệ kho hàng cho doanh nghiệp.</p>
-      <div>📍 Kho hàng: Phú Diễn, Hà Nội</div>
+      <div>📍 Kho hàng: Số 251 Đường K3, phường Từ Liêm, Hà Nội</div>
       <div>🏭 Xưởng sản xuất: Xóm Đông, thôn Khê Ngoại 4, xã Mê Linh, Hà Nội</div>
       <a href="${TEL}">📞 ${HOTLINE}</a><a href="${MAIL}">✉️ giakehntech@gmail.com</a>
     </div>
