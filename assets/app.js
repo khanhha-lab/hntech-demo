@@ -27,7 +27,7 @@ function header() {
     <a href="${TEL}">${I.phone} Hotline: <b>${HOTLINE}</b></a>
     <a href="${MAIL}">${I.mail} giakehntech@gmail.com</a>
     <span>Giờ làm việc: 8:00 – 17:30 (T2 – T7)</span>
-    <a class="sp" href="lien-he.html">Khảo sát kho miễn phí →</a>${pin(31)}
+    <a class="sp" href="lien-he.html">Tư vấn và khảo sát kho miễn phí →</a>${pin(31)}
   </div></div>
   <header class="hd"><div class="wrap">
     <button class="icbtn burger" aria-label="Mở menu" onclick="mnav(1)">${I.menu}</button>
@@ -59,8 +59,8 @@ function footer() {
       <a class="lg" href="trang-chu.html"><img src="assets/img/logo.png?v=2312a" alt="Giá kệ HNTECH"><b>GIÁ KỆ HNTECH</b></a>${pin(7, "l")}
       <div><b style="color:#fff">Công ty TNHH HN Tech</b> · MST 0110617814</div>
       <p style="margin:8px 0">Thiết kế, sản xuất và lắp đặt giá kệ kho hàng cho doanh nghiệp.</p>
-      <div>📍 Văn phòng: 8/300 Nguyễn Xiển, Thanh Xuân, Hà Nội</div>
-      <div>🏭 Xưởng: Xóm Đông, thôn Khê Ngoại 4, xã Mê Linh, Hà Nội</div>
+      <div>📍 Kho hàng: Phú Diễn, Hà Nội</div>
+      <div>🏭 Xưởng sản xuất: Xóm Đông, thôn Khê Ngoại 4, xã Mê Linh, Hà Nội</div>
       <a href="${TEL}">📞 ${HOTLINE}</a><a href="${MAIL}">✉️ giakehntech@gmail.com</a>
     </div>
     <div><h4>Chính sách</h4>
