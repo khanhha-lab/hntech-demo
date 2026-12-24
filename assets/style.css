@@ -437,3 +437,14 @@ body.nopins .demo-ui .now{display:none}
 @media (max-width:420px){
   .buy2{grid-template-columns:1fr}
 }
+
+/* ===== Khối bài viết SEO có nút Xem thêm (danh mục + sản phẩm) ===== */
+.seo{margin-top:28px;border:1px solid var(--line);border-radius:14px;padding:22px 24px;background:#fff;scroll-margin-top:90px}
+.seo-b{max-width:none;position:relative}
+.seo-b h2:first-child{margin-top:0}
+.seo-b ul,.seo-b ol{margin:0 0 16px;padding-left:22px}
+.seo-b a:not(.tel){color:var(--blue);font-weight:600;text-decoration:underline}
+.seo.clamp .seo-b{max-height:300px;overflow:hidden}
+.seo.clamp .seo-b:after{content:"";position:absolute;left:0;right:0;bottom:0;height:110px;background:linear-gradient(rgba(255,255,255,0),#fff);pointer-events:none}
+.seo-m{text-align:center;margin-top:12px}
+@media (max-width:760px){.seo{padding:18px 16px}}

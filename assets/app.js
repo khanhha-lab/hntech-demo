@@ -174,3 +174,13 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   document.addEventListener("keydown", e => { if (e.key === "Escape") { $$(".open").forEach(x => x.classList.remove("open")); } });
 });
+
+/* ---------- Khối bài viết SEO: Xem thêm / Thu gọn (không có JS thì hiện đủ bài) ---------- */
+document.addEventListener("DOMContentLoaded", () => $$(".seo").forEach(x => {
+  const body = $(".seo-b", x), btn = $(".seo-m button", x);
+  if (body.scrollHeight < 380) return;               // bài ngắn: không cần thu gọn
+  const set = o => { x.classList.toggle("clamp", !o); btn.setAttribute("aria-expanded", o); btn.textContent = o ? "Thu gọn ▴" : "Xem thêm ▾"; };
+  btn.hidden = false; set(false);
+  btn.onclick = () => { const o = x.classList.contains("clamp"); set(o); if (!o) x.scrollIntoView({ block: "start" }); };
+  body.addEventListener("focusin", () => { if (x.classList.contains("clamp")) { body.scrollTop = 0; set(true); } });
+}));
